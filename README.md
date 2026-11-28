@@ -10,23 +10,38 @@ Versie 1.0 · Nederlandstalig · Geen winstgarantie
 
 ---
 
-## Wat is FLIPSTART?
+## 🌐 Interactieve website
 
-FLIPSTART is een praktische starterskit voor tweedehands handelen. Je hoeft geen expert te zijn en je hebt geen groot startbudget nodig. Het doel is simpel: leren herkennen wat mogelijk waarde heeft, veilig inkopen, eerlijk verkopen en je werkelijke winst bijhouden.
+Open de website direct in de browser:
 
-Begin klein. Gebruik eerst spullen die je al bezit of die je gratis kunt ophalen. Koop pas voorraad als je de vraag en verkoopprijs hebt onderzocht. Er is geen garantie op winst.
+**→ Open [`index.html`](index.html)** (download of open via GitHub)
+
+Of zet GitHub Pages aan om hem live te hosten.
+
+### Wat zit erin?
+- **Interactieve winstcalculator** – bereken direct marge, max. inkoopprijs en of je je minimumwinst haalt
+- **10-minuten aankoopcheck** – afvinkbare checklist (wordt onthouden in je browser)
+- **Advertentieformules + 20 titelvoorbeelden**
+- **Kopieerbare berichten** (onderhandelen, bundels, etc.) met één klik
+- **7-daagse startchallenge**
+- Alle tips over foto’s, veiligheid en productcategorieën
 
 ## Bestanden in deze repository
 
-- `FLIPSTART_starterkit.pdf` – De volledige starterskit (PDF)
-- `FLIPSTART_bewerkbare_guide.docx` – Bewerkbare versie van de guide
-- `FLIPSTART_winstcalculator.xlsx` – Winstcalculator + voorraadlog
+| Bestand | Beschrijving |
+|---------|--------------|
+| `index.html` | Volledige interactieve website |
+| `docs/guide.md` | Tekstversie van de complete guide |
+| `calculator/` | CSV-versies van de winstcalculator |
+| `PRODUCT.md` | Info over de productpreview |
 
-## Hoe te gebruiken als preview
+## Hoe te delen met klanten / testers
 
-Deze private repository bevat de productbestanden van FLIPSTART. Je kunt ze delen met testklanten via GitHub (invite als collaborator) of de bestanden downloaden.
+1. Maak de repo **public** (Settings → General → Change visibility), of
+2. Nodig mensen uit als collaborator, of
+3. Zet GitHub Pages aan (Settings → Pages → Deploy from branch `main` / root)
 
-Voor de website: de bestanden kunnen gebruikt worden als downloadbare preview of testdelivery.
+Daarna kunnen klanten de tools live testen zonder iets te downloaden.
 
 ## Disclaimer
 
@@ -34,4 +49,4 @@ Deze toolkit is educatief en geen garantie op inkomsten. Prijzen, vraag, platfor
 
 ---
 
-Website: flipstart
+Website-naam: **flipstart**
