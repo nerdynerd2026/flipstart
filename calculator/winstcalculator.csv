@@ -1,0 +1,18 @@
+FLIPSTART | Winstcalculator
+
+Verwachte verkoopprijs (€),45
+Inkoopprijs (€),10
+Vervoer (€),3
+Reparatie / schoonmaak (€),0
+Verpakking (€),2
+Platformkosten (€),0
+Overige kosten (€),0
+Gewenste minimumwinst (€),15
+
+Totale kosten,=SUM(B3:B8)
+Geschatte winst,=B2-B9
+Winstmarge op verkoopprijs,=B10/B2
+Maximum inkoopprijs voor minimumwinst,=B2-B3-B4-B5-B6-B7-B8-B9
+Haal je minimumwinst?,=IF(B10>=B9,"Ja","Nee")
+
+Pas de gele velden aan. Schat verkoopprijs conservatief; vraagprijzen zijn geen gegarandeerde verkoopprijzen.

@@ -1,0 +1,10 @@
+# No secrets or local files
+.env
+*.key
+*.pem
+secrets/
+node_modules/
+.DS_Store
+*.log
+.vscode/
+.idea/
